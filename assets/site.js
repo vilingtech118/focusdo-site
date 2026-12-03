@@ -50,7 +50,7 @@ const T = {
     "final.lede": "Matrio is on the App Store. Free to download.",
     "foot.rights": "© 2026 VilingTech. Made with care.",
     "contact.mail": "Email us", "contact.issue": "Contact us",
-    "doc.updated": "Last updated: 18 November 2026",
+    "doc.updated": "Last updated: 3 December 2026",
   },
   fr: {
     "nav.changelog": "Nouveautés", "cl.eyebrow": "Nouveautés", "cl.title": "Notes de <em>version</em>", "cl.lede": "Toutes les versions de Matrio, de la plus récente à la plus ancienne.",
@@ -92,7 +92,7 @@ const T = {
     "final.lede": "Matrio est sur l’App Store. Téléchargement gratuit.",
     "foot.rights": "© 2026 VilingTech. Fait avec soin.",
     "contact.mail": "Nous écrire", "contact.issue": "Nous contacter",
-    "doc.updated": "Dernière mise à jour : 18 novembre 2026",
+    "doc.updated": "Dernière mise à jour : 3 décembre 2026",
   },
   "zh-Hans": {
     "nav.changelog": "更新日志", "cl.eyebrow": "更新日志", "cl.title": "版本<em>更新</em>", "cl.lede": "Matrio 的每个版本，最新的在最上面。",
@@ -134,7 +134,7 @@ const T = {
     "final.lede": "Matrio 已登陆 App Store，免费下载。",
     "foot.rights": "© 2026 VilingTech. 用心打造。",
     "contact.mail": "发邮件给我们", "contact.issue": "联系我们",
-    "doc.updated": "最后更新：2026 年 11 月 18 日",
+    "doc.updated": "最后更新：2026 年 12 月 3 日",
   },
 };
 
