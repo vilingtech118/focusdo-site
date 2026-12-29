@@ -167,6 +167,31 @@ h1 em, h2 em { font-style: normal; color: var(--do-text); }
 .hero .phone { margin-inline: auto; --w: min(310px, 74vw); }
 @media (max-width: 860px) { .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 44px; } }
 
+/* AI sorting: what you say, and what comes back */
+.ai { display: grid; grid-template-columns: 1fr 1.15fr; gap: 14px; }
+.ai h3 { display: flex; align-items: center; gap: 9px; font-size: 16px; font-weight: 600; color: var(--soft); }
+.ai h3 svg { width: 21px; height: 21px; margin: 0; color: var(--accent); }
+.ai .card { grid-column: auto; }
+.ai .said p { color: var(--ink); font-size: clamp(20px, 2.1vw, 26px); line-height: 1.5; font-weight: 500; margin: 14px 0 0; }
+.sorted ul { list-style: none; margin: 8px 0 0; padding: 0; }
+.sorted li { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 58px; padding: 8px 0; border-top: 1px solid color-mix(in srgb, var(--ink) 11%, transparent); }
+.sorted li:first-child { border-top: 0; }
+.sorted b { display: block; font-weight: 600; line-height: 1.35; }
+.sorted small { font-size: 14px; color: var(--soft); }
+.sorted em {
+  display: flex; align-items: center; gap: 7px; flex: none; font-style: normal; font-size: 14px; font-weight: 600;
+  padding: 5px 12px 5px 10px; border-radius: 99px; background: color-mix(in srgb, var(--c) 18%, transparent);
+}
+.sorted em::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+.sorted.play li { animation: sorted .45s calc(var(--i) * .16s) ease-out backwards; }
+@keyframes sorted { from { opacity: 0; transform: translateY(10px); } }
+.ai-points { list-style: none; padding: 0; margin: 30px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px 32px; }
+.ai-points b { display: block; font-size: 18px; }
+.ai-points span { color: var(--soft); font-size: 16px; }
+.ai-note { margin: 26px 0 0; font-size: 15px; color: var(--soft); }
+@media (max-width: 860px) { .ai, .ai-points { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .sorted.play li { animation: none; } }
+
 /* Look: theme cards + icon row */
 .looks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .looks button { display: block; text-align: left; border-radius: 26px; padding: 8px 8px 14px; border: 1px solid var(--line); background: var(--surface); }
