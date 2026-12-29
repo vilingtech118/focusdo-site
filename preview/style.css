@@ -121,19 +121,29 @@ h1 em, h2 em { font-style: normal; color: var(--do-text); }
 .icons button:hover { color: var(--ink); }
 .icons button[aria-pressed="true"] { color: var(--ink); font-weight: 600; }
 .icons button[aria-pressed="true"] img { box-shadow: 0 0 0 3px var(--solid), 0 0 0 5.5px var(--accent); }
-@media (max-width: 1040px) {
-  .nav { flex-wrap: wrap; }
-  .themes { order: 5; flex: 1 0 100%; }
-  .themes button { flex: 1; }
-}
-@media (max-width: 560px) {
-  .nav-links { margin-left: auto; margin-right: 0; }
-  .nav-links .opt { display: none; }
-  .themes button { flex: 1 1 auto; padding: 0 4px; gap: 4px; font-size: 12.5px; }
-  .swatch { width: 14px; height: 14px; }
-  .logo-btn { padding: 0 8px; }
+@media (max-width: 1040px) { .nav-links { margin-left: auto; margin-right: 0; } .nav-links a { display: none; } }
+/* Phone: one row. The logo itself opens the icon picker, themes are dots. */
+@media (max-width: 760px) {
+  .nav { gap: 0; padding: 4px 6px 4px 8px; border-radius: 28px; box-shadow: 0 10px 24px -18px rgba(0, 0, 0, .5); }
+  .brand img { display: none; }
+  .brand { min-height: 44px; padding-left: 8px; }
+  .logo-btn { order: -1; gap: 5px; padding: 0 2px 0 0; min-height: 44px; background: none; border-radius: 12px; }
+  .logo-btn img { width: 36px; height: 36px; flex: none; }
   .logo-btn span { display: none; }
+  .logo-btn::after {
+    content: ""; width: 6px; height: 6px; margin: -3px 3px 0 2px; opacity: .55;
+    border-right: 1.8px solid; border-bottom: 1.8px solid; transform: rotate(45deg);
+  }
+  .themes { gap: 0; padding: 0; background: none; }
+  .themes button { width: 38px; min-height: 44px; padding: 0; }
+  .themes button[aria-pressed="true"] { background: none; box-shadow: none; }
+  .themes button span:last-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .swatch { width: 22px; height: 22px; }
+  .themes button[aria-pressed="true"] .swatch { box-shadow: inset 0 0 0 1px rgba(128, 128, 128, .45), 0 0 0 2.5px var(--solid), 0 0 0 4.5px var(--accent); }
+  .lang select { background: none; min-height: 44px; padding: 0 8px; font-weight: 600; color: var(--soft); }
+  .logo-pop { left: 0; right: auto; }
 }
+@media (max-width: 359px) { .brand { display: none; } .themes { margin-left: auto; } }
 
 /* Buttons */
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; margin-top: 30px; }
