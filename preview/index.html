@@ -8,7 +8,7 @@
   <meta name="description" content="Matrio sorts every task into the Eisenhower matrix — urgent, important, both or neither — so the next right thing is always obvious. For iPhone." />
   <meta name="theme-color" content="#c4b5fd" />
   <link rel="icon" href="icons/standard-64.png" />
-  <link rel="stylesheet" href="style.css?v=2" />
+  <link rel="stylesheet" href="style.css?v=3" />
   <script>
     // Before first paint, so a saved theme never flashes the default one.
     (() => {
@@ -18,7 +18,7 @@
       document.documentElement.dataset.theme = ok.includes(t) ? t : "standard";
     })();
   </script>
-  <script src="site.js?v=2" defer></script>
+  <script src="site.js?v=3" defer></script>
 </head>
 <body>
   <div class="backdrop" aria-hidden="true"></div>
@@ -71,6 +71,37 @@
           </div>
         </div>
         <div class="phone"><img data-shot="matrix" data-i18n-alt="gal.matrix" alt="" /></div>
+      </div>
+    </section>
+
+    <section id="ai">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 data-i18n="ai.title"></h2>
+          <p class="lede" data-i18n="ai.lede"></p>
+        </div>
+        <div class="ai">
+          <div class="card said">
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2.5" width="6" height="12" rx="3"/><path d="M5 11.5a7 7 0 0 0 14 0M12 18.5V22"/></svg><span data-i18n="ai.said"></span></h3>
+            <p data-i18n="ai.text"></p>
+          </div>
+          <div class="card sorted">
+            <h3><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 3l1.9 5.1L17 10l-5.1 1.9L10 17l-1.9-5.1L3 10l5.1-1.9zM18.5 14l1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1z"/></svg><span data-i18n="ai.sorted"></span></h3>
+            <ul>
+              <li style="--c:var(--do);--i:1"><span><b data-i18n="ai.r1"></b><small data-i18n="ai.d1"></small></span><em data-i18n="q.do"></em></li>
+              <li style="--c:var(--do);--i:2"><span><b data-i18n="ai.r2"></b><small data-i18n="ai.d2"></small></span><em data-i18n="q.do"></em></li>
+              <li style="--c:var(--schedule);--i:3"><span><b data-i18n="ai.r3"></b></span><em data-i18n="q.schedule"></em></li>
+              <li style="--c:var(--delegate);--i:4"><span><b data-i18n="ai.r4"></b></span><em data-i18n="q.delegate"></em></li>
+              <li style="--c:var(--eliminate);--i:5"><span><b data-i18n="ai.r5"></b></span><em data-i18n="q.eliminate"></em></li>
+            </ul>
+          </div>
+        </div>
+        <ul class="ai-points">
+          <li><b data-i18n="ai.p1.t"></b><span data-i18n="ai.p1.p"></span></li>
+          <li><b data-i18n="ai.p2.t"></b><span data-i18n="ai.p2.p"></span></li>
+          <li><b data-i18n="ai.p3.t"></b><span data-i18n="ai.p3.p"></span></li>
+        </ul>
+        <p class="ai-note" data-i18n="ai.note"></p>
       </div>
     </section>
 

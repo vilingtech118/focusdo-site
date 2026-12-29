@@ -11,6 +11,25 @@ const LANGS = ["en", "fr", "zh-Hans"];
 
 const T = {
   en: {
+    "ai.title": "Say it all. <em>AI</em> sorts it.",
+    "ai.lede": "Paste or dictate a whole list. Apple Intelligence understands it and puts each task in the right box.",
+    "ai.said": "What you say",
+    "ai.text": "“Tomorrow at 10 am call the bank, pay the rent before Friday, book the dentist, ask Sam to book the meeting room, and clean up old newsletters.”",
+    "ai.sorted": "What you get",
+    "ai.r1": "Call the bank",
+    "ai.d1": "Tomorrow, 10:00",
+    "ai.r2": "Pay the rent",
+    "ai.d2": "Friday",
+    "ai.r3": "Book the dentist",
+    "ai.r4": "Ask Sam to book the meeting room",
+    "ai.r5": "Clean up old newsletters",
+    "ai.p1.t": "Type, paste or talk",
+    "ai.p1.p": "Dates and times are picked up along the way. Works from Siri and Shortcuts too.",
+    "ai.p2.t": "You have the last word",
+    "ai.p2.p": "Check, fix or merge tasks before anything is added.",
+    "ai.p3.t": "Private by design",
+    "ai.p3.p": "AI runs on your device or in Apple’s Private Cloud Compute, which keeps nothing. We never see your text.",
+    "ai.note": "Part of Matrio Pro: a one-time purchase, no subscription. Needs a device that supports Apple Intelligence.",
     "th.standard": "Standard", "th.midnight": "Midnight", "th.paper": "Paper", "th.dusk": "Dusk",
     "ic.standard": "Standard", "ic.neon": "Neon", "ic.eclipse": "Eclipse", "ic.orbit": "Orbit", "ic.dusk": "Dusk", "ic.gold": "Black Gold", "ic.ink": "Ink",
     "look.title": "Pick your <em>look</em>.", "look.lede": "Four themes, straight from the app. Tap one and this page changes with it.",
@@ -57,6 +76,25 @@ const T = {
     "doc.updated": "Last updated: 3 December 2026",
   },
   fr: {
+    "ai.title": "Dis tout. L’<em>IA</em> trie.",
+    "ai.lede": "Colle ou dicte toute une liste. Apple Intelligence la comprend et range chaque tâche dans la bonne case.",
+    "ai.said": "Ce que tu dis",
+    "ai.text": "« Demain à 10 h appeler la banque, payer le loyer avant vendredi, prendre rendez-vous chez le dentiste, demander à Léa de réserver la salle, et trier les vieilles newsletters. »",
+    "ai.sorted": "Ce que tu obtiens",
+    "ai.r1": "Appeler la banque",
+    "ai.d1": "Demain, 10:00",
+    "ai.r2": "Payer le loyer",
+    "ai.d2": "Vendredi",
+    "ai.r3": "Prendre rendez-vous chez le dentiste",
+    "ai.r4": "Demander à Léa de réserver la salle",
+    "ai.r5": "Trier les vieilles newsletters",
+    "ai.p1.t": "Écris, colle ou parle",
+    "ai.p1.p": "Les dates et les heures sont repérées au passage. Marche aussi avec Siri et Raccourcis.",
+    "ai.p2.t": "Tu as le dernier mot",
+    "ai.p2.p": "Vérifie, corrige ou fusionne avant d’ajouter quoi que ce soit.",
+    "ai.p3.t": "Privé par conception",
+    "ai.p3.p": "L’IA tourne sur ton appareil ou dans le Private Cloud Compute d’Apple, qui ne garde rien. Nous ne voyons jamais ton texte.",
+    "ai.note": "Inclus dans Matrio Pro : un achat unique, sans abonnement. Nécessite un appareil compatible avec Apple Intelligence.",
     "th.standard": "Standard", "th.midnight": "Minuit", "th.paper": "Papier", "th.dusk": "Crépuscule",
     "ic.standard": "Standard", "ic.neon": "Néon", "ic.eclipse": "Éclipse", "ic.orbit": "Orbite", "ic.dusk": "Crépuscule", "ic.gold": "Or noir", "ic.ink": "Encre",
     "look.title": "Choisis ton <em>style</em>.", "look.lede": "Quatre thèmes, les mêmes que dans l’app. Touche-en un : la page change avec lui.",
@@ -103,6 +141,25 @@ const T = {
     "doc.updated": "Dernière mise à jour : 3 décembre 2026",
   },
   "zh-Hans": {
+    "ai.title": "一口气说完，<br><em>AI</em> 帮你分好。",
+    "ai.lede": "粘贴或说出一串任务，Apple 智能理解后，把每个任务放进对的格子。",
+    "ai.said": "你说的话",
+    "ai.text": "“明天上午十点给银行打电话，周五前交房租，约牙医，让小王订会议室，清理旧的订阅邮件。”",
+    "ai.sorted": "整理好的任务",
+    "ai.r1": "给银行打电话",
+    "ai.d1": "明天 10:00",
+    "ai.r2": "交房租",
+    "ai.d2": "周五",
+    "ai.r3": "约牙医",
+    "ai.r4": "让小王订会议室",
+    "ai.r5": "清理旧的订阅邮件",
+    "ai.p1.t": "打字、粘贴或直接说",
+    "ai.p1.p": "日期和时间会自动识别，也可以通过 Siri 和快捷指令使用。",
+    "ai.p2.t": "最后由你决定",
+    "ai.p2.p": "添加之前，可以核对、修改或合并任务。",
+    "ai.p3.t": "隐私有保障",
+    "ai.p3.p": "AI 在你的设备上或 Apple 私有云中运行，Apple 不保留任何数据，我们也看不到你的文字。",
+    "ai.note": "包含在 Matrio Pro 中：一次购买，没有订阅。需要支持 Apple 智能的设备。",
     "th.standard": "标准", "th.midnight": "午夜", "th.paper": "纸白", "th.dusk": "暮色",
     "ic.standard": "标准", "ic.neon": "霓虹", "ic.eclipse": "日食", "ic.orbit": "星轨", "ic.dusk": "暮色", "ic.gold": "黑金", "ic.ink": "水墨",
     "look.title": "选一个<em>你的</em>风格。", "look.lede": "四套主题，和 App 里一模一样。点一下，整个网页跟着换。",
@@ -277,4 +334,12 @@ document.addEventListener("DOMContentLoaded", () => {
   if (sel) sel.addEventListener("change", (e) => { lang = e.target.value; setLang(lang); });
   setUpLook();
   applyLook();
+  // The sorted list lands row by row the first time it scrolls into view.
+  const sorted = document.querySelector(".sorted");
+  if (sorted && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(([e]) => {
+      if (e.isIntersecting) { sorted.classList.add("play"); io.disconnect(); }
+    }, { threshold: 0.35 });
+    io.observe(sorted);
+  }
 });
