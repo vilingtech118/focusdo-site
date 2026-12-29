@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex" />
+  <title data-i18n-title data-ten="Matrio — Do what matters" data-tfr="Matrio — Fais ce qui compte" data-tzhhans="Matrio — 做重要的事">Matrio — Do what matters</title>
+  <meta name="description" content="Matrio sorts every task into the Eisenhower matrix — urgent, important, both or neither — so the next right thing is always obvious. For iPhone." />
+  <meta name="theme-color" content="#c4b5fd" />
+  <link rel="icon" href="icons/standard-64.png" />
+  <link rel="stylesheet" href="style.css?v=1" />
+  <script>
+    // Before first paint, so a saved theme never flashes the default one.
+    (() => {
+      const ok = ["standard", "midnight", "paper", "dusk"];
+      let t = new URLSearchParams(location.search).get("theme");
+      try { t = ok.includes(t) ? t : localStorage.getItem("matrio-theme"); } catch (_) { /* storage blocked */ }
+      document.documentElement.dataset.theme = ok.includes(t) ? t : "standard";
+    })();
+  </script>
+  <script src="site.js?v=1" defer></script>
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="./"><img data-icon src="icons/standard.webp" alt="" width="34" height="34" />Matrio</a>
+    <nav class="nav-links" aria-label="Main">
+      <a class="opt" href="#features" data-i18n="nav.features">Features</a>
+      <a class="opt" href="../privacy.html" data-i18n="nav.privacy">Privacy</a>
+      <a href="../support.html" data-i18n="nav.support">Support</a>
+    </nav>
+    <div class="themes" role="group" data-i18n-label="look.theme" aria-label="Theme">
+      <button type="button" data-set-theme="standard" aria-pressed="false"><span class="swatch"></span><span data-i18n="th.standard">Standard</span></button>
+      <button type="button" data-set-theme="midnight" aria-pressed="false"><span class="swatch"></span><span data-i18n="th.midnight">Midnight</span></button>
+      <button type="button" data-set-theme="paper" aria-pressed="false"><span class="swatch"></span><span data-i18n="th.paper">Paper</span></button>
+      <button type="button" data-set-theme="dusk" aria-pressed="false"><span class="swatch"></span><span data-i18n="th.dusk">Dusk</span></button>
+    </div>
+    <button type="button" class="logo-btn" id="logo-btn" aria-expanded="false" aria-controls="logo-pop" data-i18n-label="look.icon" aria-label="App icon"><img data-icon src="icons/standard.webp" alt="" width="26" height="26" /><span>Logo</span></button>
+    <label class="lang">
+      <select id="lang" aria-label="Language">
+        <option value="en">EN</option><option value="fr">FR</option><option value="zh-Hans">中文</option>
+      </select>
+    </label>
+    <div class="logo-pop" id="logo-pop" hidden>
+      <div class="icons">
+          <button type="button" data-set-icon="standard" aria-pressed="false"><img src="icons/standard.webp" alt="" width="60" height="60" /><span data-i18n="ic.standard">Standard</span></button>
+          <button type="button" data-set-icon="neon" aria-pressed="false"><img src="icons/neon.webp" alt="" width="60" height="60" /><span data-i18n="ic.neon">Neon</span></button>
+          <button type="button" data-set-icon="eclipse" aria-pressed="false"><img src="icons/eclipse.webp" alt="" width="60" height="60" /><span data-i18n="ic.eclipse">Eclipse</span></button>
+          <button type="button" data-set-icon="orbit" aria-pressed="false"><img src="icons/orbit.webp" alt="" width="60" height="60" /><span data-i18n="ic.orbit">Orbit</span></button>
+          <button type="button" data-set-icon="dusk" aria-pressed="false"><img src="icons/dusk.webp" alt="" width="60" height="60" /><span data-i18n="ic.dusk">Dusk</span></button>
+          <button type="button" data-set-icon="gold" aria-pressed="false"><img src="icons/gold.webp" alt="" width="60" height="60" /><span data-i18n="ic.gold">Black Gold</span></button>
+          <button type="button" data-set-icon="ink" aria-pressed="false"><img src="icons/ink.webp" alt="" width="60" height="60" /><span data-i18n="ic.ink">Ink</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker" data-i18n="hero.eyebrow"></p>
+          <h1 data-i18n="hero.title">Do what <em>matters</em>.<br>Drop the rest.</h1>
+          <p class="lede" data-i18n="hero.lede"></p>
+          <div class="actions">
+            <a class="btn" href="https://apps.apple.com/app/id6767477493">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.02-1.5-2.62-1.7-3.19-1.72-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.62 1.11 8.79.73 1.06 1.6 2.25 2.75 2.21 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.71.71 2.88.69 1.19-.02 1.94-1.08 2.67-2.15.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.33-3.55zM14.18 6.13c.61-.74 1.02-1.76.91-2.78-.88.04-1.94.59-2.57 1.32-.56.65-1.06 1.69-.93 2.69.98.08 1.98-.5 2.59-1.23z"/></svg>
+              <span><small data-i18n="cta.soon">Download</small><span data-i18n="cta.store">on the App Store</span></span>
+            </a>
+            <a class="link" href="#how" data-i18n="cta.how">See how it works</a>
+          </div>
+        </div>
+        <div class="phone"><img data-shot="matrix" data-i18n-alt="gal.matrix" alt="" /></div>
+      </div>
+    </section>
+
+    <section id="look">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 data-i18n="look.title"></h2>
+          <p class="lede" data-i18n="look.lede"></p>
+        </div>
+        <div class="looks">
+          <button type="button" data-set-theme="standard" aria-pressed="false"><span class="shot" style="display:block"><img data-shot="matrix:standard" alt="" /></span><b data-i18n="th.standard">Standard</b><small data-i18n="look.free"></small></button>
+          <button type="button" data-set-theme="midnight" aria-pressed="false"><span class="shot" style="display:block"><img data-shot="matrix:midnight" alt="" /></span><b data-i18n="th.midnight">Midnight</b><small data-i18n="look.pro"></small></button>
+          <button type="button" data-set-theme="paper" aria-pressed="false"><span class="shot" style="display:block"><img data-shot="matrix:paper" alt="" /></span><b data-i18n="th.paper">Paper</b><small data-i18n="look.pro"></small></button>
+          <button type="button" data-set-theme="dusk" aria-pressed="false"><span class="shot" style="display:block"><img data-shot="matrix:dusk" alt="" /></span><b data-i18n="th.dusk">Dusk</b><small data-i18n="look.pro"></small></button>
+        </div>
+        <div class="card icon-panel">
+          <h3 data-i18n="look.icon">App icon</h3>
+          <div class="icons">
+          <button type="button" data-set-icon="standard" aria-pressed="false"><img src="icons/standard.webp" alt="" width="60" height="60" /><span data-i18n="ic.standard">Standard</span></button>
+          <button type="button" data-set-icon="neon" aria-pressed="false"><img src="icons/neon.webp" alt="" width="60" height="60" /><span data-i18n="ic.neon">Neon</span></button>
+          <button type="button" data-set-icon="eclipse" aria-pressed="false"><img src="icons/eclipse.webp" alt="" width="60" height="60" /><span data-i18n="ic.eclipse">Eclipse</span></button>
+          <button type="button" data-set-icon="orbit" aria-pressed="false"><img src="icons/orbit.webp" alt="" width="60" height="60" /><span data-i18n="ic.orbit">Orbit</span></button>
+          <button type="button" data-set-icon="dusk" aria-pressed="false"><img src="icons/dusk.webp" alt="" width="60" height="60" /><span data-i18n="ic.dusk">Dusk</span></button>
+          <button type="button" data-set-icon="gold" aria-pressed="false"><img src="icons/gold.webp" alt="" width="60" height="60" /><span data-i18n="ic.gold">Black Gold</span></button>
+          <button type="button" data-set-icon="ink" aria-pressed="false"><img src="icons/ink.webp" alt="" width="60" height="60" /><span data-i18n="ic.ink">Ink</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <div class="section-head"><h2 data-i18n="how.title"></h2></div>
+        <div class="quads">
+          <div class="quad" style="--c:var(--do)">
+            <h3><i></i><span data-i18n="how.s1.t"></span></h3>
+            <p data-i18n="how.s1.p"></p>
+            <div class="task" data-i18n="t1"></div>
+            <div class="task" data-i18n="t2"></div>
+          </div>
+          <div class="quad" style="--c:var(--delegate)">
+            <h3><i></i><span data-i18n="how.s3.t"></span></h3>
+            <p data-i18n="how.s3.p"></p>
+            <div class="task" data-i18n="t5"></div>
+            <div class="task done" data-i18n="t6"></div>
+          </div>
+          <div class="quad" style="--c:var(--schedule)">
+            <h3><i></i><span data-i18n="how.s2.t"></span></h3>
+            <p data-i18n="how.s2.p"></p>
+            <div class="task" data-i18n="t3"></div>
+            <div class="task" data-i18n="t4"></div>
+          </div>
+          <div class="quad" style="--c:var(--eliminate)">
+            <h3><i></i><span data-i18n="how.s4.t"></span></h3>
+            <p data-i18n="how.s4.p"></p>
+            <div class="task" data-i18n="t7"></div>
+            <div class="task done" data-i18n="t8"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 data-i18n="feat.title"></h2>
+          <p class="lede" data-i18n="feat.lede"></p>
+        </div>
+        <div class="features">
+          <article class="card wide" style="--c:var(--do)">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>
+            <h3 data-i18n="f.focus.t">A focus timer on your Lock Screen</h3>
+            <p data-i18n="f.focus.p">Start a Pomodoro from any task.</p>
+            <div class="island" aria-hidden="true">
+              <span class="ring"></span>
+              <div><span data-i18n="f.focus.task">Prepare Monday’s pitch</span><small data-i18n="f.focus.phase">Focus</small></div>
+              <b>17:42</b>
+            </div>
+          </article>
+          <article class="card" style="--c:var(--delegate)">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/></svg>
+            <h3 data-i18n="f.widget.t">Today, on your Home Screen</h3>
+            <p data-i18n="f.widget.p">A widget keeps your “Do now” list one glance away.</p>
+          </article>
+          <article class="card" style="--c:var(--schedule)">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>
+            <h3 data-i18n="f.cal.t">A calendar that thinks ahead</h3>
+            <p data-i18n="f.cal.p">Due dates, reminders and recurring tasks.</p>
+          </article>
+          <article class="card" style="--c:var(--delegate)">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+            <h3 data-i18n="f.stats.t">See your week</h3>
+            <p data-i18n="f.stats.p">Tasks done, streaks, and where your time went.</p>
+          </article>
+          <article class="card" style="--c:var(--schedule)">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 0 0 .5-8.97A6 6 0 0 0 6.34 9.5 4 4 0 0 0 6.5 19z"/></svg>
+            <h3 data-i18n="f.sync.t">Synced through your iCloud</h3>
+            <p data-i18n="f.sync.p">Stored in your own private iCloud.</p>
+          </article>
+          <article class="card" style="--c:var(--do)">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8l4 4-4 4M6 8l-4 4 4 4M2 12h20"/></svg>
+            <h3 data-i18n="f.gesture.t">Fast, native gestures</h3>
+            <p data-i18n="f.gesture.p">Swipe to complete, snooze or delete.</p>
+          </article>
+          <article class="card" style="--c:var(--schedule)">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M12 4v16"/></svg>
+            <h3 data-i18n="f.duo.t">Ready for foldables</h3>
+            <p data-i18n="f.duo.p">On a large inner display, the whole matrix sits beside your list.</p>
+          </article>
+          <article class="card" style="--c:var(--delegate)">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+            <h3 data-i18n="f.lang.t">Speaks your language</h3>
+            <p data-i18n="f.lang.p">English, Français, 简体中文 — and a beautiful dark mode.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <div class="section-head"><h2 data-i18n="gal.title"></h2></div>
+        <div class="gallery" tabindex="0" role="group" aria-label="Screenshots">
+          <figure><div class="phone"><img data-shot="matrix" alt="" /></div><figcaption data-i18n="gal.matrix"></figcaption></figure>
+          <figure><div class="phone"><img data-shot="list" alt="" /></div><figcaption data-i18n="gal.list"></figcaption></figure>
+          <figure><div class="phone"><img data-shot="calendar" alt="" /></div><figcaption data-i18n="gal.calendar"></figcaption></figure>
+          <figure><div class="phone"><img data-shot="stats" alt="" /></div><figcaption data-i18n="gal.stats"></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="pledge">
+          <div>
+            <h2 data-i18n="pledge.title"></h2>
+            <p class="lede" data-i18n="pledge.p"></p>
+            <p style="margin:18px 0 0"><a class="link" href="../privacy.html" data-i18n="pledge.link"></a></p>
+          </div>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="pledge.l1"></span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="pledge.l2"></span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="pledge.l3"></span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="pledge.l4"></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="wrap">
+        <img data-icon src="icons/standard.webp" alt="" width="116" height="116" />
+        <h2 data-i18n="final.title"></h2>
+        <p class="lede" data-i18n="final.lede"></p>
+        <div class="actions">
+            <a class="btn" href="https://apps.apple.com/app/id6767477493">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.02-1.5-2.62-1.7-3.19-1.72-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.62 1.11 8.79.73 1.06 1.6 2.25 2.75 2.21 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.71.71 2.88.69 1.19-.02 1.94-1.08 2.67-2.15.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.33-3.55zM14.18 6.13c.61-.74 1.02-1.76.91-2.78-.88.04-1.94.59-2.57 1.32-.56.65-1.06 1.69-.93 2.69.98.08 1.98-.5 2.59-1.23z"/></svg>
+              <span><small data-i18n="cta.soon">Download</small><span data-i18n="cta.store">on the App Store</span></span>
+            </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span data-i18n="foot.rights"></span>
+      <nav aria-label="Footer">
+        <a href="../privacy.html" data-i18n="nav.privacy">Privacy</a>
+        <a href="../support.html" data-i18n="nav.support">Support</a>
+        <a data-contact href="#">Contact</a>
+        <a href="../changelog.html" data-i18n="nav.changelog">What's new</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
