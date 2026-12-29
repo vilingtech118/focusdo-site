@@ -73,7 +73,7 @@ const T = {
     "final.lede": "Matrio is on the App Store. Free to download.",
     "foot.rights": "© 2026 VilingTech. Made with care.",
     "contact.mail": "Email us", "contact.issue": "Contact us",
-    "doc.updated": "Last updated: 3 December 2026",
+    "doc.updated": "Last updated: 28 December 2026",
   },
   fr: {
     "ai.title": "Dis tout. L’<em>IA</em> trie.",
@@ -138,7 +138,7 @@ const T = {
     "final.lede": "Matrio est sur l’App Store. Téléchargement gratuit.",
     "foot.rights": "© 2026 VilingTech. Fait avec soin.",
     "contact.mail": "Nous écrire", "contact.issue": "Nous contacter",
-    "doc.updated": "Dernière mise à jour : 3 décembre 2026",
+    "doc.updated": "Dernière mise à jour : 28 décembre 2026",
   },
   "zh-Hans": {
     "ai.title": "一口气说完，<br><em>AI</em> 帮你分好。",
@@ -203,7 +203,7 @@ const T = {
     "final.lede": "Matrio 已登陆 App Store，免费下载。",
     "foot.rights": "© 2026 VilingTech. 用心打造。",
     "contact.mail": "发邮件给我们", "contact.issue": "联系我们",
-    "doc.updated": "最后更新：2026 年 12 月 3 日",
+    "doc.updated": "最后更新：2026 年 12 月 28 日",
   },
 };
 
@@ -284,6 +284,7 @@ function setUpLook() {
     applyLook();
   }));
   const btn = document.getElementById("logo-btn");
+  if (!btn) return; // text pages have no pickers
   const pop = document.getElementById("logo-pop");
   const toggle = (open) => { pop.hidden = !open; btn.setAttribute("aria-expanded", open); };
   btn.addEventListener("click", () => toggle(pop.hidden));
@@ -306,6 +307,35 @@ function applyContact(lang) {
   });
 }
 
+// Release notes: one entry per App Store release, newest first, added by the
+// app repo's scripts/release.sh.
+let changelog = null;
+function renderChangelog(lang) {
+  const list = document.getElementById("changelog");
+  if (!list || !changelog) return;
+  const fmt = new Intl.DateTimeFormat(lang, { year: "numeric", month: "long", day: "numeric" });
+  list.replaceChildren(...changelog.map((e) => {
+    const li = document.createElement("li");
+    const h = document.createElement("h2");
+    h.textContent = e.version;
+    const d = document.createElement("time");
+    d.dateTime = e.date;
+    d.textContent = fmt.format(new Date(`${e.date}T12:00:00`));
+    // A release's notes are one sentence or a list of them (one per change).
+    const notes = e.notes[lang] || e.notes.en;
+    let body;
+    if (Array.isArray(notes)) {
+      body = document.createElement("ul");
+      body.append(...notes.map((n) => { const item = document.createElement("li"); item.textContent = n; return item; }));
+    } else {
+      body = document.createElement("p");
+      body.textContent = notes;
+    }
+    li.append(h, d, body);
+    return li;
+  }));
+}
+
 function setLang(lang) {
   const dict = T[lang];
   document.documentElement.lang = lang;
@@ -324,6 +354,7 @@ function setLang(lang) {
   if (sel) sel.value = lang;
   applyShots(lang);
   applyContact(lang);
+  renderChangelog(lang);
   try { localStorage.setItem("focusdo-lang", lang); } catch (_) { /* ignore */ }
 }
 
@@ -334,6 +365,12 @@ document.addEventListener("DOMContentLoaded", () => {
   if (sel) sel.addEventListener("change", (e) => { lang = e.target.value; setLang(lang); });
   setUpLook();
   applyLook();
+  if (document.getElementById("changelog")) {
+    fetch("../assets/changelog.json", { cache: "no-cache" })
+      .then((r) => r.json())
+      .then((data) => { changelog = data; renderChangelog(lang); })
+      .catch(() => { /* list stays empty */ });
+  }
   // The sorted list lands row by row the first time it scrolls into view.
   const sorted = document.querySelector(".sorted");
   if (sorted && "IntersectionObserver" in window) {
