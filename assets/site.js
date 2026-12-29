@@ -11,6 +11,30 @@ const LANGS = ["en", "fr", "zh-Hans"];
 
 const T = {
   en: {
+    "soon": "Coming soon", "soon.2": "Coming with Matrio 2.0", // remove once 2.0 (and the icons) are out
+    "ai.title": "Say it all. <em>AI</em> sorts it.",
+    "ai.lede": "Paste or dictate a whole list. Apple Intelligence understands it and puts each task in the right box.",
+    "ai.said": "What you say",
+    "ai.text": "“Tomorrow at 10 am call the bank, pay the rent before Friday, book the dentist, ask Sam to book the meeting room, and clean up old newsletters.”",
+    "ai.sorted": "What you get",
+    "ai.r1": "Call the bank",
+    "ai.d1": "Tomorrow, 10:00",
+    "ai.r2": "Pay the rent",
+    "ai.d2": "Friday",
+    "ai.r3": "Book the dentist",
+    "ai.r4": "Ask Sam to book the meeting room",
+    "ai.r5": "Clean up old newsletters",
+    "ai.p1.t": "Type, paste or talk",
+    "ai.p1.p": "Dates and times are picked up along the way. Works from Siri and Shortcuts too.",
+    "ai.p2.t": "You have the last word",
+    "ai.p2.p": "Check, fix or merge tasks before anything is added.",
+    "ai.p3.t": "Private by design",
+    "ai.p3.p": "AI runs on your device or in Apple’s Private Cloud Compute, which keeps nothing. We never see your text.",
+    "ai.note": "Part of Matrio Pro: a one-time purchase, no subscription. Needs a device that supports Apple Intelligence.",
+    "th.standard": "Standard", "th.midnight": "Midnight", "th.paper": "Paper", "th.dusk": "Dusk",
+    "ic.standard": "Standard", "ic.neon": "Neon", "ic.eclipse": "Eclipse", "ic.orbit": "Orbit", "ic.dusk": "Dusk", "ic.gold": "Black Gold", "ic.ink": "Ink",
+    "look.title": "Pick your <em>look</em>.", "look.lede": "Four themes, straight from the app. Tap one and this page changes with it.",
+    "look.theme": "Theme", "look.icon": "App icon", "look.free": "Free", "look.pro": "Matrio Pro",
     "nav.changelog": "What's new", "cl.eyebrow": "What's new", "cl.title": "Release <em>notes</em>", "cl.lede": "Every version of Matrio, newest first.",
     "nav.features": "Features", "nav.privacy": "Privacy", "nav.support": "Support",
     "hero.eyebrow": "Eisenhower matrix · for iPhone",
@@ -53,6 +77,30 @@ const T = {
     "doc.updated": "Last updated: 28 December 2026",
   },
   fr: {
+    "soon": "Bientôt", "soon.2": "Arrive avec Matrio 2.0", // remove once 2.0 (and the icons) are out
+    "ai.title": "Dis tout. L’<em>IA</em> trie.",
+    "ai.lede": "Colle ou dicte toute une liste. Apple Intelligence la comprend et range chaque tâche dans la bonne case.",
+    "ai.said": "Ce que tu dis",
+    "ai.text": "« Demain à 10 h appeler la banque, payer le loyer avant vendredi, prendre rendez-vous chez le dentiste, demander à Léa de réserver la salle, et trier les vieilles newsletters. »",
+    "ai.sorted": "Ce que tu obtiens",
+    "ai.r1": "Appeler la banque",
+    "ai.d1": "Demain, 10:00",
+    "ai.r2": "Payer le loyer",
+    "ai.d2": "Vendredi",
+    "ai.r3": "Prendre rendez-vous chez le dentiste",
+    "ai.r4": "Demander à Léa de réserver la salle",
+    "ai.r5": "Trier les vieilles newsletters",
+    "ai.p1.t": "Écris, colle ou parle",
+    "ai.p1.p": "Les dates et les heures sont repérées au passage. Marche aussi avec Siri et Raccourcis.",
+    "ai.p2.t": "Tu as le dernier mot",
+    "ai.p2.p": "Vérifie, corrige ou fusionne avant d’ajouter quoi que ce soit.",
+    "ai.p3.t": "Privé par conception",
+    "ai.p3.p": "L’IA tourne sur ton appareil ou dans le Private Cloud Compute d’Apple, qui ne garde rien. Nous ne voyons jamais ton texte.",
+    "ai.note": "Inclus dans Matrio Pro : un achat unique, sans abonnement. Nécessite un appareil compatible avec Apple Intelligence.",
+    "th.standard": "Standard", "th.midnight": "Minuit", "th.paper": "Papier", "th.dusk": "Crépuscule",
+    "ic.standard": "Standard", "ic.neon": "Néon", "ic.eclipse": "Éclipse", "ic.orbit": "Orbite", "ic.dusk": "Crépuscule", "ic.gold": "Or noir", "ic.ink": "Encre",
+    "look.title": "Choisis ton <em>style</em>.", "look.lede": "Quatre thèmes, les mêmes que dans l’app. Touche-en un : la page change avec lui.",
+    "look.theme": "Thème", "look.icon": "Icône de l’app", "look.free": "Gratuit", "look.pro": "Matrio Pro",
     "nav.changelog": "Nouveautés", "cl.eyebrow": "Nouveautés", "cl.title": "Notes de <em>version</em>", "cl.lede": "Toutes les versions de Matrio, de la plus récente à la plus ancienne.",
     "nav.features": "Fonctionnalités", "nav.privacy": "Confidentialité", "nav.support": "Aide",
     "hero.eyebrow": "Matrice d’Eisenhower · pour iPhone",
@@ -95,6 +143,30 @@ const T = {
     "doc.updated": "Dernière mise à jour : 28 décembre 2026",
   },
   "zh-Hans": {
+    "soon": "即将推出", "soon.2": "即将随 Matrio 2.0 推出", // remove once 2.0 (and the icons) are out
+    "ai.title": "一口气说完，<br><em>AI</em> 帮你分好。",
+    "ai.lede": "粘贴或说出一串任务，Apple 智能理解后，把每个任务放进对的格子。",
+    "ai.said": "你说的话",
+    "ai.text": "“明天上午十点给银行打电话，周五前交房租，约牙医，让小王订会议室，清理旧的订阅邮件。”",
+    "ai.sorted": "整理好的任务",
+    "ai.r1": "给银行打电话",
+    "ai.d1": "明天 10:00",
+    "ai.r2": "交房租",
+    "ai.d2": "周五",
+    "ai.r3": "约牙医",
+    "ai.r4": "让小王订会议室",
+    "ai.r5": "清理旧的订阅邮件",
+    "ai.p1.t": "打字、粘贴或直接说",
+    "ai.p1.p": "日期和时间会自动识别，也可以通过 Siri 和快捷指令使用。",
+    "ai.p2.t": "最后由你决定",
+    "ai.p2.p": "添加之前，可以核对、修改或合并任务。",
+    "ai.p3.t": "隐私有保障",
+    "ai.p3.p": "AI 在你的设备上或 Apple 私有云中运行，Apple 不保留任何数据，我们也看不到你的文字。",
+    "ai.note": "包含在 Matrio Pro 中：一次购买，没有订阅。需要支持 Apple 智能的设备。",
+    "th.standard": "标准", "th.midnight": "午夜", "th.paper": "纸白", "th.dusk": "暮色",
+    "ic.standard": "标准", "ic.neon": "霓虹", "ic.eclipse": "日食", "ic.orbit": "星轨", "ic.dusk": "暮色", "ic.gold": "黑金", "ic.ink": "水墨",
+    "look.title": "选一个<em>你的</em>风格。", "look.lede": "四套主题，和 App 里一模一样。点一下，整个网页跟着换。",
+    "look.theme": "主题", "look.icon": "App 图标", "look.free": "免费", "look.pro": "Matrio Pro",
     "nav.changelog": "更新日志", "cl.eyebrow": "更新日志", "cl.title": "版本<em>更新</em>", "cl.lede": "Matrio 的每个版本，最新的在最上面。",
     "nav.features": "功能", "nav.privacy": "隐私", "nav.support": "帮助",
     "hero.eyebrow": "艾森豪威尔矩阵 · iPhone 版",
@@ -154,14 +226,73 @@ function pickLang() {
   return "en";
 }
 
-const dark = window.matchMedia("(prefers-color-scheme: dark)");
+// Theme and app icon. Each theme brings a matching icon until the visitor
+// picks one; both choices are remembered. ?theme= and ?icon= preset them.
+const THEMES = { standard: "standard", midnight: "neon", paper: "ink", dusk: "dusk" };
+const ICONS = ["standard", "neon", "eclipse", "orbit", "dusk", "gold", "ink"];
 
+function stored(key, allowed) {
+  const q = new URLSearchParams(location.search).get(key);
+  if (allowed.includes(q)) return q;
+  try {
+    const v = localStorage.getItem(`matrio-${key}`);
+    if (allowed.includes(v)) return v;
+  } catch (_) { /* storage blocked */ }
+  return null;
+}
+function remember(key, value) {
+  try { localStorage.setItem(`matrio-${key}`, value); } catch (_) { /* ignore */ }
+}
+
+let theme = stored("theme", Object.keys(THEMES)) || "standard";
+let icon = stored("icon", ICONS);
+
+const isDark = () => theme === "midnight" || theme === "dusk";
+
+// Real app screenshots: "matrix" follows the page's theme, "matrix:dusk" is fixed.
 function applyShots(lang) {
   document.querySelectorAll("img[data-shot]").forEach((img) => {
-    const [tab, forced] = img.dataset.shot.split(":");
-    const mode = forced || (dark.matches && (tab === "matrix" || tab === "stats") ? "dark" : "light");
-    img.src = `assets/shots/${lang}-${mode}-${tab}.jpg`;
+    const [tab, fixed] = img.dataset.shot.split(":");
+    img.src = `assets/shots/${lang}-${fixed || theme}-${tab}.webp`;
   });
+}
+
+function applyLook() {
+  const root = document.documentElement;
+  root.dataset.theme = theme;
+  const shown = icon || THEMES[theme];
+  // Standard and Ink have a night version, like on the Home Screen.
+  const art = (name) => (isDark() && (name === "standard" || name === "ink") ? `${name}-dark` : name);
+  document.querySelectorAll("img[data-icon]").forEach((img) => { img.src = `assets/icons/${art(shown)}.webp`; });
+  document.querySelector('link[rel="icon"]').href = `assets/icons/${art(shown)}-64.png`;
+  document.querySelectorAll("[data-set-theme]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.setTheme === theme));
+  document.querySelectorAll("[data-set-icon]").forEach((b) => {
+    b.setAttribute("aria-pressed", b.dataset.setIcon === shown);
+    b.querySelector("img").src = `assets/icons/${art(b.dataset.setIcon)}.webp`;
+  });
+  document.querySelector('meta[name="theme-color"]').content = getComputedStyle(root).getPropertyValue("--page").trim();
+  applyShots(root.lang);
+}
+
+function setUpLook() {
+  document.querySelectorAll("[data-set-theme]").forEach((b) => b.addEventListener("click", () => {
+    theme = b.dataset.setTheme;
+    icon = null; // a new theme brings its own icon back
+    remember("theme", theme); remember("icon", "");
+    applyLook();
+  }));
+  document.querySelectorAll("[data-set-icon]").forEach((b) => b.addEventListener("click", () => {
+    icon = b.dataset.setIcon;
+    remember("icon", icon);
+    applyLook();
+  }));
+  const btn = document.getElementById("logo-btn");
+  if (!btn) return; // text pages have no pickers
+  const pop = document.getElementById("logo-pop");
+  const toggle = (open) => { pop.hidden = !open; btn.setAttribute("aria-expanded", open); };
+  btn.addEventListener("click", () => toggle(pop.hidden));
+  document.addEventListener("click", (e) => { if (!pop.contains(e.target) && !btn.contains(e.target)) toggle(false); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !pop.hidden) { toggle(false); btn.focus(); } });
 }
 
 function applyContact(lang) {
@@ -215,6 +346,8 @@ function setLang(lang) {
     const v = dict[el.dataset.i18n];
     if (v != null) el.innerHTML = v;
   });
+  document.querySelectorAll("[data-i18n-label]").forEach((el) => el.setAttribute("aria-label", dict[el.dataset.i18nLabel]));
+  document.querySelectorAll("[data-i18n-alt]").forEach((el) => { el.alt = dict[el.dataset.i18nAlt]; });
   const title = document.querySelector("title[data-i18n-title]");
   if (title) {
     const t = title.dataset[`t${lang.replace("-", "").toLowerCase()}`];
@@ -233,21 +366,20 @@ document.addEventListener("DOMContentLoaded", () => {
   setLang(lang);
   const sel = document.getElementById("lang");
   if (sel) sel.addEventListener("change", (e) => { lang = e.target.value; setLang(lang); });
-  dark.addEventListener?.("change", () => applyShots(lang));
+  setUpLook();
+  applyLook();
   if (document.getElementById("changelog")) {
     fetch("assets/changelog.json", { cache: "no-cache" })
       .then((r) => r.json())
       .then((data) => { changelog = data; renderChangelog(lang); })
       .catch(() => { /* list stays empty */ });
   }
-
-  const els = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window) {
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
-    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
-    els.forEach((el) => io.observe(el));
-  } else {
-    els.forEach((el) => el.classList.add("in"));
+  // The sorted list lands row by row the first time it scrolls into view.
+  const sorted = document.querySelector(".sorted");
+  if (sorted && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(([e]) => {
+      if (e.isIntersecting) { sorted.classList.add("play"); io.disconnect(); }
+    }, { threshold: 0.35 });
+    io.observe(sorted);
   }
 });
