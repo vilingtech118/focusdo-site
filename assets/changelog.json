@@ -4,52 +4,73 @@
     "date": "2026-12-30",
     "notes": {
       "en": [
-        "AI triage: check and fix before adding — tap a task to edit it, swipe to merge it, and bring back anything the AI left out.",
-        "AI triage uses Apple’s Private Cloud Compute when it’s available, so a dictated list is understood as a whole.",
-        "Add tasks by voice with Siri, or let Matrio take in the reminders from your \"Matrio\" list.",
-        "Calendar: your Google, iCloud or Outlook events appear next to your tasks; tap one to turn it into a task.",
-        "iPad: drag a task from one box to another; pointer feedback with a trackpad.",
-        "Matrio comes to iPad: wide layouts, portrait and landscape, keyboard shortcuts.",
-        "Matrio Pro: « Sort tasks » with Siri, Shortcuts and Spotlight.",
-        "Matrio Pro: dictate your tasks; pause to start the next one.",
-        "Matrio Pro: paste a list and the on-device AI sorts each task into the right quadrant.",
-        "Matrio Pro: themes (including Midnight), fonts and AI task triage, as a one-time purchase.",
-        "Give up tasks: « Give Up All » in Eliminate (with undo), or swipe a task; find them in List › Given up to restore or delete, cleared automatically after 30 days.",
-        "Matrio Pro: two more themes, Paper (light) and Dusk (warm dark).",
-        "Matrio Pro: pick the app’s font — rounded, serif or typewriter.",
-        "Matrio Pro: the Midnight theme, dark and understated."
+        "Matrio comes to iPad: big screen, portrait and landscape, keyboard shortcuts, drag and drop between boxes",
+        "Calendar: your Google, iCloud or Outlook events appear next to your tasks",
+        "Reminders and Siri: add a reminder to the \"Matrio\" list and it becomes a task",
+        "Give up tasks: \"Give Up All\" in Eliminate, or a swipe; recover them for 30 days in List › Given up",
+        "Matrio Pro: paste or dictate a list; Apple Intelligence puts each task in the right box, and you check, fix or merge before adding",
+        "Matrio Pro: \"Sort tasks\" with Siri, Shortcuts and Spotlight",
+        "Matrio Pro: Midnight, Paper and Dusk themes",
+        "Matrio Pro: rounded, serif or typewriter fonts",
+        "Everything that was free stays free."
       ],
       "fr": [
-        "Tri par IA : vérifie et corrige avant d’ajouter — touche une tâche pour la modifier, glisse pour la fusionner, et retrouve ce que l’IA a laissé de côté.",
-        "Le tri par IA s’appuie sur le cloud privé d’Apple quand il est disponible : une liste dictée est comprise d’un seul tenant.",
-        "Ajoutez des tâches à la voix avec Siri, ou laissez Matrio reprendre les rappels de votre liste « Matrio ».",
-        "Calendrier : vos événements Google, iCloud ou Outlook s’affichent à côté de vos tâches ; touchez-en un pour en faire une tâche.",
-        "iPad : glissez une tâche d’une case à l’autre ; retour visuel au trackpad.",
-        "Matrio arrive sur iPad : écrans larges, portrait et paysage, raccourcis clavier.",
-        "Matrio Pro : « Trier des tâches » avec Siri, Raccourcis et Spotlight.",
-        "Matrio Pro : dictez vos tâches, une pause passe à la suivante.",
-        "Matrio Pro : collez une liste, l’IA de l’iPhone trie chaque tâche dans le bon quadrant.",
-        "Matrio Pro : thèmes (dont Minuit), polices et tri des tâches par IA, en achat unique.",
-        "Abandonner des tâches : « Tout abandonner » dans Éliminer (annulable), ou un glissement sur une tâche ; retrouvez-les dans Liste › Abandon pour les restaurer ou les supprimer, effacées automatiquement après 30 jours.",
-        "Matrio Pro : deux thèmes de plus, Papier (clair) et Crépuscule (sombre et chaud).",
-        "Matrio Pro : choisis la police de l’app — arrondie, serif ou machine à écrire.",
-        "Matrio Pro : le thème Minuit, sombre et sobre."
+        "Matrio arrive sur iPad : grand écran, portrait et paysage, raccourcis clavier, glisser-déposer entre les cases",
+        "Calendrier : vos événements Google, iCloud ou Outlook s'affichent à côté de vos tâches",
+        "Rappels et Siri : ajoutez un rappel à la liste « Matrio », il devient une tâche",
+        "Abandonner des tâches : « Tout abandonner » dans Éliminer, ou un glissement ; récupérables 30 jours dans Liste › Abandon",
+        "Matrio Pro : collez ou dictez une liste, Apple Intelligence range chaque tâche dans la bonne case ; vérifiez, corrigez ou fusionnez avant d'ajouter",
+        "Matrio Pro : « Trier des tâches » avec Siri, Raccourcis et Spotlight",
+        "Matrio Pro : thèmes Minuit, Papier et Crépuscule",
+        "Matrio Pro : polices arrondie, serif ou machine à écrire",
+        "Tout ce qui était gratuit le reste."
       ],
       "zh-Hans": [
-        "AI 整理：添加前可核对修改——点任务编辑、滑动合并，还能找回 AI 略过的内容。",
-        "AI 整理在可用时使用 Apple 私有云，整段理解你口述的任务。",
-        "用 Siri 语音添加任务，或让 Matrio 自动收取「Matrio」提醒事项列表。",
-        "日历：Google、iCloud 或 Outlook 日程显示在任务旁边；点一下日程即可变成任务。",
-        "iPad：把任务拖到另一个格子即可移动；使用触控板时有指针反馈。",
-        "Matrio 支持 iPad：大屏布局、横竖屏和键盘快捷键。",
-        "Matrio Pro：通过 Siri、快捷指令和聚焦搜索「整理任务」。",
-        "Matrio Pro：直接说出任务，停顿一下就开始下一个。",
-        "Matrio Pro：粘贴一串任务，iPhone 上的 AI 自动把每个任务分到对应象限。",
-        "Matrio Pro：主题（含「午夜」）、字体和 AI 分象限，一次购买，永久使用。",
-        "放弃任务：在「不必做」里「全部放弃」（可撤销），或左滑单个任务放弃；在「列表 › 已放弃」中恢复或删除，30 天后自动清除。",
-        "Matrio Pro：新增两个主题，「纸白」（浅色）和「暮色」（暖色深色）。",
-        "Matrio Pro：可选择 App 字体——圆体、衬线或打字机。",
-        "Matrio Pro：「午夜」主题，深色、克制。"
+        "Matrio 支持 iPad：大屏布局、横竖屏、键盘快捷键，还能在格子之间拖动任务",
+        "日历：你的 Google、iCloud 或 Outlook 日程显示在任务旁边",
+        "提醒事项与 Siri：把提醒加到\"Matrio\"列表，它就会变成任务",
+        "放弃任务：在\"不必做\"里\"全部放弃\"，或左滑单个任务；30 天内可在\"列表 › 已放弃\"中恢复",
+        "Matrio Pro：粘贴或说出一串任务，Apple 智能把每个任务放进对的格子；添加前可以核对、修改、合并",
+        "Matrio Pro：通过 Siri、快捷指令和聚焦搜索\"整理任务\"",
+        "Matrio Pro：\"午夜\"\"纸白\"\"暮色\"三款主题",
+        "Matrio Pro：圆体、衬线或打字机字体",
+        "原来免费的功能，依然免费。"
+      ]
+    }
+  },
+  {
+    "version": "1.2",
+    "date": "2026-11-24",
+    "notes": {
+      "en": [
+        "Pomodoro: when a focus ends, you choose — a break, another focus or task done. No more breaks starting on their own.",
+        "Fixed a crash when tapping a notification.",
+        "FocusDo is now Matrio: same app, new name.",
+        "Tasks list: the first task no longer hides under the filter bar.",
+        "Lighter, easier-to-read typography.",
+        "iPhone Duo: in landscape, Stats shows two columns, one on each side of the fold.",
+        "iPhone Duo: the calendar now lays out correctly on the cover display and in landscape.",
+        "Lighter Stats: numbers and titles are no longer bold."
+      ],
+      "fr": [
+        "Pomodoro : à la fin d’un focus, vous choisissez — pause, nouveau focus ou tâche terminée. Plus de pauses qui démarrent seules.",
+        "Correction d’un plantage en touchant une notification.",
+        "FocusDo devient Matrio : même app, nouveau nom.",
+        "Liste des tâches : la première tâche ne se cache plus sous la barre de filtres.",
+        "Une typographie plus légère et plus lisible.",
+        "iPhone Duo : en paysage, les statistiques s'affichent sur deux colonnes, de part et d'autre du pli.",
+        "iPhone Duo : le calendrier s'affiche correctement sur l'écran extérieur et en paysage.",
+        "Statistiques plus légères : chiffres et titres moins gras."
+      ],
+      "zh-Hans": [
+        "番茄钟：专注结束后由你选择休息、继续专注或完成任务，不再自动开始休息。",
+        "修复点击通知时 App 崩溃的问题。",
+        "FocusDo 更名为 Matrio：还是同一个 App，换了新名字。",
+        "任务列表：第一条任务不再被筛选栏挡住。",
+        "字体排版更轻盈、更易读。",
+        "iPhone Duo：横屏时统计页分两栏，以折痕为界。",
+        "iPhone Duo：日历在外屏和横屏下显示正常了。",
+        "统计页更清爽：数字和标题不再加粗。"
       ]
     }
   },
